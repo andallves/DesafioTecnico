@@ -4,6 +4,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Vendas", "Vendas\Vendas.csp
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Estoque", "Estoque\Estoque.csproj", "{29EFFC1A-B0D0-4448-B2A9-8C7F5C60D24D}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Juros", "Juros\Juros.csproj", "{2B6450AA-16A1-40B5-BF9C-536013153BD8}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -18,5 +20,9 @@ Global
 		{29EFFC1A-B0D0-4448-B2A9-8C7F5C60D24D}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{29EFFC1A-B0D0-4448-B2A9-8C7F5C60D24D}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{29EFFC1A-B0D0-4448-B2A9-8C7F5C60D24D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2B6450AA-16A1-40B5-BF9C-536013153BD8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2B6450AA-16A1-40B5-BF9C-536013153BD8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2B6450AA-16A1-40B5-BF9C-536013153BD8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2B6450AA-16A1-40B5-BF9C-536013153BD8}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
